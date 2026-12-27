@@ -1,0 +1,32 @@
+name: Signaler un bug / Report a bug
+description: Quelque chose ne marche pas dans Pulse. / Something doesn't work in Pulse.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Cette page est publique. Ne mets ni lien privé, ni information personnelle. / This page is public, so leave out private links and personal details.
+  - type: textarea
+    id: what
+    attributes:
+      label: Que se passe-t-il ? / What happens?
+      description: Ce que tu as fait, et le message affiché par Pulse. / What you did, and the message Pulse showed.
+    validations:
+      required: true
+  - type: input
+    id: site
+    attributes:
+      label: Site concerné / Which site?
+      placeholder: YouTube, TikTok, Twitch…
+  - type: input
+    id: version
+    attributes:
+      label: Version de Pulse / Pulse version
+      description: Dans « Mes vidéos », puis « Réglages ». / In "My videos", then "Settings".
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]

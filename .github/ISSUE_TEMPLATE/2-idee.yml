@@ -1,0 +1,11 @@
+name: Proposer une idée / Suggest an idea
+description: Une envie pour la suite de Pulse. / Something you'd like in Pulse.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Ton idée / Your idea
+      description: Ce que tu voudrais faire, et à quoi ça te servirait. / What you'd like to do, and why it would help.
+    validations:
+      required: true
